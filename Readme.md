@@ -53,28 +53,6 @@ I am an **AI Developer** who builds practical applications on top of large langu
 
 ---
 
-## Featured Projects
-
-| Project | What it does | Tech Stack |
-|---------|--------------|------------|
-| [**Stateful Agentic AI Graph Application**](https://github.com/Codeabhi096/Stateful-Agentic-AI-Graph-Application) | A stateful chatbot built as a LangGraph graph, with a Streamlit UI where you pick the Groq model and use case. Settings live in a config file. | Python, LangGraph, LangChain, Groq, Streamlit |
-| [**Hellobooks AI Accounting Assistant**](https://github.com/Codeabhi096/Hellobooks-AI-Accounting-Assistant) | A Retrieval-Augmented Generation (RAG) system that answers basic accounting questions from a curated knowledge base. | Python, RAG |
-| [**NeuraChat AI**](https://github.com/Codeabhi096/Neurachat-AI) | A multi-theme AI chatbot with real-time streaming responses and a smooth, fast chat experience. | Python, Streamlit |
-| [**AI-Based Exam Proctoring System**](https://github.com/Codeabhi096/AI-Based_Exam_Proctoring_System) | Real-time exam monitoring that detects face, eye gaze, tab switching and suspicious behaviour using a multi-camera pipeline. | Flask, MySQL, OpenCV, YOLO |
-| [**Gesture and Voice Controlled Virtual Mouse**](https://github.com/Codeabhi096/Gesture_And_Voice-Controlled_Virtual-Mouse) | Lets users control the mouse with hand gestures and voice commands for a more accessible, hands-free experience. | Python, Computer Vision, Speech |
-
----
-
-## Certifications
-
-| Certification | Issuer | Year | Credential |
-|---------------|--------|------|------------|
-| **AWS Cloud Operations** | Amazon Web Services | 2024 | [Verify](https://www.credly.com/earner/earned/badge/2f0582f7-043d-4eed-9458-a4cc5677a137) |
-| **Python for Data Science** | NPTEL, IIT Madras | 2024 | [Verify](https://drive.google.com/file/d/1YcIfa4qerMhXhT6KtB6sdSmKlJZWinrO/view) |
-| **Data Mining for Decision Making** | NPTEL, IIT Mandi | 2026 | — |
-
----
-
 ## GitHub Analytics
 
 <div align="center">
@@ -105,7 +83,7 @@ I am an **AI Developer** who builds practical applications on top of large langu
 
 <div align="center">
 
-**Open to AI Developer, GenAI Engineer and Python Developer roles, and to collaborations on LLM, RAG and agentic AI projects.**
+**Open to AI related roles , and to collaborations on AI based ( ML , DL , NLP , Computer vison) , LLM, RAG and agentic AI projects.**
 
 Feel free to reach out about LangChain, LangGraph, RAG, LLM apps or computer-vision projects.
 
