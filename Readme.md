@@ -1,92 +1,127 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=Abhishek%20Kumar&fontSize=52&color=0:0a0a1a,50:0d1b3e,100:0a0a1a&fontColor=00d4ff&fontAlignY=38&desc=AI%20Developer&descAlignY=60&descSize=20&descColor=7dd3fc" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=00D4FF&center=true&vCenter=true&width=800&height=40&lines=Building+LLM+apps+and+RAG+systems;Stateful+agents+with+LangChain+%7C+LangGraph;Computer+Vision+%7C+Python+%7C+Streamlit+%7C+FastAPI;Turning+AI+ideas+into+working+products" alt="Typing SVG"/>
-
+<img src="./assets/hero.svg" width="100%" alt="Abhishek Kumar — AI Engineer, Generative AI, Agentic AI and Machine Learning"/>
 <br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishekbhardwaj01/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishek.pathak01111@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=codeabhi096&label=Profile+Views&color=00d4ff&style=for-the-badge)
-
+<strong>AI ENGINEERING  ·  GENERATIVE AI  ·  AGENTIC SYSTEMS  ·  PYTHON</strong>
+<br/><br/>
+<a href="https://github.com/Codeabhi096">
+  <img src="https://img.shields.io/badge/GitHub-Codeabhi096-111827?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/abhishekbhardwaj01/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"/>
+</a>
 </div>
-
----
-
-## About Me
-
-I am an **AI Developer** who builds practical applications on top of large language models. My work covers **RAG systems, chatbots, stateful agents and computer-vision tools**, and I care about taking an idea from a notebook to a working app that other people can use. I am currently **open to AI Developer, GenAI Engineer and Python Developer opportunities**.
-
-**What I do**
-
-- Build **LLM-powered apps** with LangChain and fast inference providers such as Groq
-- Design **RAG pipelines** that answer questions from a curated knowledge base
-- Create **stateful, multi-step agents** with LangGraph (nodes, edges and shared state)
-- Use **structured outputs (Pydantic)** to get reliable, validated data from LLMs
-- Build **computer-vision systems** with OpenCV and YOLO
-- Ship demos and tools as **Streamlit, Flask and FastAPI** apps
-
----
-
-## Currently Exploring
-
-- **Agentic AI**: tool-using agents, multi-step workflows and graph-based orchestration with LangGraph
-- **Model selection and evaluation**: choosing the right model for the task, handling deprecations, rate limits and fallbacks
-- **Production habits**: config-driven apps, clean project structure, error handling and clear documentation
-
----
-
-## Technical Skills
-
-| Category | Tools & Technologies |
-|----------|----------------------|
-| **Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **GenAI & Agentic AI** | LLM APIs, Prompt Engineering, RAG, LangChain, LangGraph, Structured Output (Pydantic), AI Agents, Tool Use |
-| **LLM Providers** | Groq, OpenAI-compatible APIs |
-| **Vector Stores** | FAISS, Chroma |
-| **Computer Vision** | OpenCV, YOLO |
-| **Machine Learning** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-| **Apps & Backend** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) |
-| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-
----
-
-## GitHub Analytics
-
+<br/>
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=codeabhi096&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00d4ff&icon_color=00d4ff&text_color=7dd3fc&border_radius=12&include_all_commits=true&count_private=true" height="180" alt="GitHub Stats"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeabhi096&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00d4ff&text_color=7dd3fc&border_radius=12&langs_count=8" height="180" alt="Top Languages"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=codeabhi096&theme=tokyonight&hide_border=true&background=0D1117&stroke=00d4ff&ring=00d4ff&fire=FF6B6B&currStreakLabel=00d4ff&sideLabels=7dd3fc&dates=7dd3fc&border_radius=12" width="75%" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=codeabhi096&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00d4ff&line=00d4ff&point=ffffff&area=true&area_color=00d4ff" width="97%" alt="Contribution Graph"/>
-
+  <img src="./assets/section-about.svg" width="100%" alt="About"/>
 </div>
-
----
-
-## Get in Touch
-
-| Platform | Link |
-|----------|------|
-| **Email** | [abhishek.pathak01111@gmail.com](mailto:abhishek.pathak01111@gmail.com) |
-| **LinkedIn** | [linkedin.com/in/abhishekbhardwaj01](https://www.linkedin.com/in/abhishekbhardwaj01/) |
-| **GitHub** | [github.com/Codeabhi096](https://github.com/Codeabhi096) |
-
+I'm Abhishek Kumar, an AI/ML graduate who enjoys building practical applications with Python. I’m interested in taking ideas from experimentation to usable software — connecting models, LLM workflows and APIs into end-to-end applications.
+Currently, I'm deepening my skills in Generative AI, RAG, Agentic AI and backend engineering, while exploring ways to automate real-world workflows.
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 <div align="center">
-
-**Open to AI related roles , and to collaborations on AI based ( ML , DL , NLP , Computer vison) , LLM, RAG and agentic AI projects.**
-
-Feel free to reach out about LangChain, LangGraph, RAG, LLM apps or computer-vision projects.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:0d1b3e,100:0a0a1a&height=110&section=footer" width="100%"/>
-
+  <img src="./assets/section-focus.svg" width="100%" alt="Areas of focus"/>
+</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 / AI & Machine Learning</strong><br/><br/>
+      <code>Machine Learning</code> <code>Deep Learning</code><br/>
+      <code>NLP</code> <code>Computer Vision</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 / Generative AI</strong><br/><br/>
+      <code>LLMs</code> <code>RAG</code> <code>Vector Search</code><br/>
+      <code>Prompt Engineering</code> <code>AI Agents</code><br/>
+      <code>LangChain</code> <code>LangGraph</code> <code>Google ADK</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>03 / Backend & Engineering</strong><br/><br/>
+      <code>Python</code> <code>FastAPI</code> <code>Flask</code><br/>
+      <code>REST APIs</code> <code>SQL</code> <code>Git</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>04 / Automation</strong><br/><br/>
+      <code>n8n</code> <code>Zapier</code> <code>Make</code><br/>
+      <code>API Integrations</code> <code>Workflow Automation</code>
+    </td>
+  </tr>
+</table>
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+<div align="center">
+  <img src="./assets/section-stack.svg" width="100%" alt="Technology stack"/>
+</div>
+<div align="center">
+LANGUAGES & BACKEND
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask&theme=dark" height="48" alt="Python, FastAPI and Flask"/>
+MACHINE LEARNING & DATA
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,pandas,numpy&theme=dark" height="48" alt="PyTorch, TensorFlow, OpenCV, Pandas and NumPy"/>
+DATABASES & INFRASTRUCTURE
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,docker,aws&theme=dark" height="48" alt="MySQL, MongoDB, PostgreSQL, Docker and AWS"/>
+DEVELOPER TOOLS
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" height="48" alt="Git, GitHub, VS Code and Linux"/>
+</div>
+<sub>Tech stack reflects tools I work with or am actively learning. Hands-on depth may vary by technology.</sub>
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+<div align="center">
+  <img src="./assets/section-learning.svg" width="100%" alt="Currently learning"/>
+</div>
+<table>
+  <tr>
+    <td>◈</td><td><strong>Agentic AI</strong></td>
+    <td>Building reliable multi-step agent workflows</td>
+  </tr>
+  <tr>
+    <td>◈</td><td><strong>LLM Applications</strong></td>
+    <td>RAG, evaluation and production-oriented patterns</td>
+  </tr>
+  <tr>
+    <td>◈</td><td><strong>AI System Design</strong></td>
+    <td>Designing maintainable AI-powered systems</td>
+  </tr>
+  <tr>
+    <td>◈</td><td><strong>Backend Engineering</strong></td>
+    <td>APIs, databases, testing and deployment</td>
+  </tr>
+  <tr>
+    <td>◈</td><td><strong>Workflow Automation</strong></td>
+    <td>Connecting tools, APIs and AI services</td>
+  </tr>
+</table>
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+<div align="center">
+  <img src="./assets/section-analytics.svg" width="100%" alt="GitHub analytics"/>
+</div>
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Codeabhi096&show_icons=true&hide_border=true&bg_color=0B0F19&title_color=00D9FF&icon_color=8B5CF6&text_color=C9D1D9&ring_color=00D9FF&include_all_commits=true" alt="GitHub statistics"/>
+  &nbsp;
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codeabhi096&layout=compact&hide_border=true&bg_color=0B0F19&title_color=00D9FF&text_color=C9D1D9&langs_count=6" alt="Most used languages"/>
+</div>
+<div align="center">
+  <img width="96%" src="https://streak-stats.demolab.com/?user=Codeabhi096&hide_border=true&background=0B0F19&ring=00D9FF&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D9FF&sideLabels=7DD3FC&dates=7DD3FC" alt="GitHub contribution streak"/>
+</div>
+<div align="center">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Codeabhi096&bg_color=0B0F19&color=00D9FF&line=4285FF&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=true&hide_title=true" alt="GitHub contribution activity graph"/>
+</div>
+<div align="center">
+  <img width="96%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution calendar"/>
+</div>
+<div align="center"><sub>Analytics are generated by third-party services and may occasionally be unavailable or delayed.</sub></div>
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+<div align="center">
+  <img src="./assets/section-contact.svg" width="100%" alt="Contact"/>
+  <br/><br/>
+  <a href="https://github.com/Codeabhi096">
+    <img src="https://img.shields.io/badge/GitHub-Codeabhi096-111827?style=flat-square&logo=github&logoColor=00D9FF" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/abhishekbhardwaj01/">
+    <img src="https://img.shields.io/badge/LinkedIn-abhishekbhardwaj01-111827?style=flat-square&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:abhishek.pathak01111@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get%20in%20touch-111827?style=flat-square&logo=gmail&logoColor=00D9FF" alt="Email"/>
+  </a>
+</div>
+<br/>
+<div align="center">
+  <sub><code>BUILD WITH CURIOSITY&nbsp; · &nbsp;ENGINEER WITH INTENT&nbsp; · &nbsp;KEEP ITERATING</code></sub>
 </div>
